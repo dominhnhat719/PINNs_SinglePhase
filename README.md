@@ -1,1 +1,1 @@
-# PINNs_Welltesting
+# PINNs for  solve Well Testing Equation in reservoir
